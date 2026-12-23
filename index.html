@@ -11,9 +11,6 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-
-
-    
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -23,19 +20,20 @@
     <link rel="stylesheet" href="./css/main.css" />
   </head>
   <body>
-    <header id="header">
+    <header class="header" id="header">
+     <div class="container header-container">
       <a class="logo" href="./index.html"
         ><span class="accent">Web</span>Studio</a
       >
       <nav class="navigation">
-        <ul>
+        <ul class="navigation-list">
           <li><a class="nav-link" href="#features">Features</a></li>
           <li><a class="nav-link" href="#team">Team</a></li>
           <li><a class="nav-link" href="#portfolio">Portfolio</a></li>
         </ul>
       </nav>
       <address class="header-address">
-        <ul>
+        <ul class="header-address-position">
           <li>
             <a class="address-link" href="mailto:info@devstudio.com"
               >info@devstudio.com</a
@@ -48,6 +46,7 @@
           </li>
         </ul>
       </address>
+      </div>
     </header>
 
     <main>
@@ -57,7 +56,7 @@
       </section>
 
       <section class="features" id="features">
-        <h2 class="features-title">Our Features</h2>
+        <h2 class="features-title sr-only">Our Features</h2>
         <ul class="features-list">
           <li class="features-item">
             <h3 class="features-subtitle">Strategy</h3>
@@ -91,8 +90,9 @@
       </section>
 
       <section class="team" id="team">
+        <div class="container">
         <h2 class="team-title">Our Team</h2>
-        <ul>
+        <ul class="team-list">
           <li class="team-item">
             <img src="./images/team-1.jpg" width="264" alt="Mark Guerrero" />
             <h3 class="team-subtitle">Mark Guerrero</h3>
@@ -114,8 +114,10 @@
             <p class="team-text">UI Designer</p>
           </li>
         </ul>
+        </div>
       </section>
       <section class="portfolio" id="portfolio">
+        <div class="container">
         <h2 class="portfolio-title">Our Portfolio</h2>
         <ul class="portfolio-list">
           <li class="portfolio-item">
@@ -124,8 +126,10 @@
               width="360"
               alt="Portfolio Interface"
             />
+            <div class="portfolio-card-content">
             <h3 class="portfolio-subtitle">Banking App</h3>
             <p class="portfolio-text">App</p>
+            </div>
           </li>
           <li class="portfolio-item">
             <img
@@ -133,8 +137,10 @@
               width="360"
               alt="Portfolio Banking"
             />
+            <div class="portfolio-card-content">
             <h3 class="portfolio-subtitle">Cashless Payment</h3>
             <p class="portfolio-text">Marketing</p>
+            </div>
           </li>
           <li class="portfolio-item">
             <img
@@ -142,8 +148,10 @@
               width="360"
               alt="Portfolio Cashless Payment"
             />
+            <div class="portfolio-card-content">
             <h3 class="portfolio-subtitle">Meditation App</h3>
             <p class="portfolio-text">App</p>
+            </div>
           </li>
           <li class="portfolio-item">
             <img
@@ -151,8 +159,10 @@
               width="360"
               alt="Portfolio Meditation App"
             />
+            <div class="portfolio-card-content">
             <h3 class="portfolio-subtitle">Taxi Service</h3>
             <p class="portfolio-text">Marketing</p>
+            </div>
           </li>
           <li class="portfolio-item">
             <img
@@ -160,8 +170,10 @@
               width="360"
               alt="Portfolio Taxi Service"
             />
+            <div class="portfolio-card-content">
             <h3 class="portfolio-subtitle">Screen Illustrations</h3>
             <p class="portfolio-text">Design</p>
+            </div>
           </li>
           <li class="portfolio-item">
             <img
@@ -169,10 +181,13 @@
               width="360"
               alt="Portfolio Online Courses"
             />
+            <div class="portfolio-card-content">
             <h3 class="portfolio-subtitle">Online Courses</h3>
             <p class="portfolio-text">Marketing</p>
+            </div>
           </li>
         </ul>
+        </div>
       </section>
     </main>
 

@@ -1,3 +1,9 @@
+.features {
+ max-width: 1158px;
+ margin-left: auto;
+ margin-right: auto;
+ padding: 100px 5px;
+}
 .features-title {
  font-weight: 700;
  font-size: 36px;
@@ -6,7 +12,18 @@
  text-align: center;
  color: var(--navy-blue);
 }
-
+.sr-only {
+ position: absolute;
+ white-space: nowrap;
+ width: 1px;
+ height: 1px;
+ overflow: hidden;
+ border: 0;
+ padding: 0;
+ clip: rect(0 0 0 0);
+ clip-path: inset(100%);
+ margin: -1px;
+}
 .features-subtitle {
  font-weight: 500;
  font-size: 20px;
@@ -21,4 +38,10 @@
  line-height: 1.5;
  letter-spacing: 0.02em;
  color: var(--slate);
+ padding-right: 10px;
+ margin: 0 auto;
+}
+.features-list{
+ display: flex;
+ padding:0;
 }

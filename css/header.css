@@ -1,4 +1,22 @@
+.header {
+ padding: 0 15px;
+width: 1158px;
+height: 72px;
+max-width: 1158px;
+display:flex;
+justify-content:space-between;
 
+}
+.header-container {
+ display: flex;
+ align-items: center;
+ 
+}
+.container {
+  max-width: 1158px;
+  padding-inline: 15px;
+  margin-inline: auto;
+}
 .logo {
 font-family: "Raleway", sans-serif;
  font-weight: 700;
@@ -12,7 +30,10 @@ line-height: 1.33333;
 .accent {
  color: var(--iris);
 }
-
+.navigation-list{
+ display: flex;
+gap: 40px;
+}
 .nav-link {
  font-weight: 500;
  font-size: 16px;
@@ -25,8 +46,20 @@ line-height: 1.33333;
 .nav-link:focus {
  color: var(--ocean);
 }
+.nav-link:active {
+color: var(--ocean);
+border-radius: 2px;
+width: 65px;
+height: 4px;
+}
 .header-address {
  font-style: normal;
+ 
+ 
+}
+.header-address-position{
+ display: flex;
+ gap: 40px;
 }
 .address-link {
  font-weight: 400;
