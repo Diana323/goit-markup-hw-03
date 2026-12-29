@@ -2,12 +2,14 @@
  background-color: var(--cloud);
  width:1440px;
   margin-left: auto;
- margin-right: auto;
+  margin-right: auto;
+  padding-top: 120px;
+  padding-bottom: 120px;
 }
 .team-list{
  display: flex;
  gap: 24px;
- 
+
 }
 .team-title {
  font-weight: 700;
@@ -16,6 +18,7 @@
  letter-spacing: 0.02em;
  text-align: center;
  color: var(--navy-blue);
+ padding-bottom: 15px;
 }
 
 .team-item {
