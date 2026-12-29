@@ -1,24 +1,24 @@
 .team{
- background-color: var(--cloud);
- width:1440px;
+  background-color: var(--cloud);
+  width:1440px;
   margin-left: auto;
   margin-right: auto;
   padding-top: 120px;
   padding-bottom: 120px;
 }
 .team-list{
- display: flex;
- gap: 24px;
-
+  display: flex;
+  gap: 24px;
+  padding: 0px;
 }
 .team-title {
- font-weight: 700;
- font-size: 36px;
- line-height: 1.11;
- letter-spacing: 0.02em;
- text-align: center;
- color: var(--navy-blue);
- padding-bottom: 15px;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.11;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: var(--navy-blue);
+  padding-bottom: 15px;
 }
 
 .team-item {

@@ -1,11 +1,11 @@
 .header {
- padding: 0 15px;
+/*  padding: 0 15px;
 width: 1158px;
 height: 72px;
 max-width: 1158px;
 display:flex;
-justify-content:space-between;
-
+justify-content:space-between; */
+ border-bottom: 1px solid #e7e9fc;
 }
 .header-container {
  display: flex;
@@ -21,10 +21,11 @@ justify-content:space-between;
 font-family: "Raleway", sans-serif;
  font-weight: 700;
  font-size: 18px;
-line-height: 1.33333;
+ line-height: 1.17;
  letter-spacing: 0.03em;
  text-transform: uppercase;
  color: var(--navy-blue);
+  margin-right: 76px;
 }
 
 .accent {
@@ -35,6 +36,9 @@ line-height: 1.33333;
 gap: 40px;
 }
 .nav-link {
+  display: block;
+  padding-top: 24px;
+  padding-bottom: 24px;
  font-weight: 500;
  font-size: 16px;
  line-height: 1.5;
@@ -54,7 +58,7 @@ height: 4px;
 }
 .header-address {
  font-style: normal;
- 
+ margin-left: auto;
  
 }
 .header-address-position{

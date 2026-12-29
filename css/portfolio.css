@@ -34,6 +34,7 @@
  flex-wrap: wrap;
  column-gap: 24px;
   row-gap: 48px;
+  padding: 0px;
 }
 .portfolio-item {
   width: calc((100% - 48px) / 3);
