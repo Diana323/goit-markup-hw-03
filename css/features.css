@@ -1,8 +1,7 @@
 .features {
- max-width: 1158px;
- margin-left: auto;
- margin-right: auto;
- padding: 100px 5px;
+ /* max-width: 1158px; */
+  padding-top: 120px; 
+  padding-bottom: 120px;
 }
 .features-title {
  font-weight: 700;
@@ -30,6 +29,7 @@
  line-height: 1.2;
  letter-spacing: 0.02em;
  color: var(--navy-blue);
+  margin-bottom: 8px;
 }
 
 .features-text {
@@ -38,10 +38,13 @@
  line-height: 1.5;
  letter-spacing: 0.02em;
  color: var(--slate);
- padding-right: 10px;
+/*  padding-right: 10px; */
  margin: 0 auto;
 }
 .features-list{
  display: flex;
- padding:0;
+  gap: 24px;
+}
+.features-item {
+  width: calc((100% - 72px) / 4); /* Або flex-basis: calc((100% - 72px) / 4); */
 }

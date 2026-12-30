@@ -1,8 +1,8 @@
 .team{
   background-color: var(--cloud);
-  width:1440px;
-  margin-left: auto;
-  margin-right: auto;
+
+/*   margin-left: auto;
+  margin-right: auto; */
   padding-top: 120px;
   padding-bottom: 120px;
 }
@@ -18,11 +18,15 @@
   letter-spacing: 0.02em;
   text-align: center;
   color: var(--navy-blue);
-  padding-bottom: 15px;
+  margin-bottom: 72px;
 }
 
 .team-item {
- background-color: var(--white);
+  background-color: var(--white);
+  border-radius: 0 0 4px 4px;
+}
+.team-card-content {
+  padding: 32px 16px;
 }
 
 .team-subtitle {
@@ -31,6 +35,7 @@
  line-height: 1.2;
  letter-spacing: 0.02em;
  text-align: center;
+ margin-bottom: 8px;
  color: var(--navy-blue);
 }
 
